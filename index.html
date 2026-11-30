@@ -21,8 +21,6 @@
                     <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
                 </a>
             </div>
-            <!-- Inside the header-inner div right below logo-box, add a semantic HTML nav bar with an unordered list 
-             for Home, About Us, Services, Team, and Contact using class names I can style with Flexbox later. -->
             <nav class="site-nav" aria-label="Main navigation">
                 <ul class="nav-list">
                     <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
@@ -44,10 +42,8 @@
        <!-- Using an <a> tag styled as a gold button since it
         links down to Contact -->
         <section id="home" class="hero-section">
-            <!-- Container keeps content centered while the CSS background
-             image stretched full-width -->
              <div class="container">
-                <!-- Overlay box give the text a dark transparent background in CSS -->
+                <img src="images/main-banner.jpg" alt="Three Star Media banner" class="hero-image">
                  <div class="hero-overlay">
                     <!-- Main page heading (onl h1 on the page) -->
                      <h1 class="hero-title"> Welcome to Three Star Media</h1>
@@ -64,7 +60,7 @@
              <div class="container about-inner">
                 <!-- Wrapping inage in a div for easier grid sizing later -->
                  <div class="about-image">
-                    <img src="image/about-us.jpg" alt="Ping pong table and seating area in the Three Star Media office">
+                          <img src="images/about-us.jpg" alt="Ping pong table and seating area in the Three Star Media office">
                  </div>
                  <!-- text colomun beside the image on desktop -->
                   <div class="about-content">
@@ -78,10 +74,29 @@
                   </div>
              </div>
          </section>
+
+         <!-- using <section> for our services; will use a six column CSS grid on desktop so the top two cards span three columns and the bottom three span two columns -->
+            <section id="services" class="services-section">
+                <div class="container">
+                    <h2 class="section-title">Our Services</h2>
+
+                    <!-- Grid Wrapper for all 5 service cards -->
+                     <div class="services-grid">
+                        <!-- Using <article> bc each service card is a standalone item -->
+                            <article class="service-card card-digital">
+                                <img src="images/digital.jpg" alt="Digital transformation" class="service-img">
+                                
+                            </article>
+                        <!-- Grouping text and link inside .service-info so I can add padong and the cream background in css -->
+                         <div
+                    </div>
+                </div>
+            </section>
+         
     </main>
 
-    <footer>
-        
-    </footer>
+<footer>
+
+</footer>
 </body>
 </html>
