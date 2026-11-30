@@ -8,6 +8,12 @@
      <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
+<!-- =====================================================================
+  HEADER & NAV
+  Using a container inside the header so the dark background can stretch 
+  full width while the content stays centered. On mibile three with stack;
+  on desktop I will use Flexbox to put the log, nav, and search in one row.   
+====================================================================== -->
     <header class="site-header">
         <div class="container header-inner">
             <div class="logo-box">
@@ -15,7 +21,17 @@
                     <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
                 </a>
             </div>
-
+            <!-- Inside the header-inner div right below logo-box, add a semantic HTML nav bar with an unordered list 
+             for Home, About Us, Services, Team, and Contact using class names I can style with Flexbox later. -->
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
             
         </div>
 
