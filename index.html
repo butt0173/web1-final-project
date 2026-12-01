@@ -89,7 +89,7 @@
                                 <p class="service-desc">
                                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam eius iusto impedit fuga alias libero accusantium consectetur tenetur reprehenderit excepturi error, cumque ipsam dignissimos odit modi autem labore eaque! Nam?
                                 </p>
-                                <a href="#" class="btn btn-dark">Digital plans &#9654;</a>
+                                <button type="button" class="btn btn-dark">Digital plans &#9654;</button>
                             </div>
                         </article>
 
@@ -100,7 +100,7 @@
                                 <p class="service-desc">
                                     Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sequi nobis labore id vitae porro possimus tempore corrupti amet impedit debitis iure ipsa odit provident, itaque quibusdam eligendi quos rerum odio?
                                 </p>
-                                <a href="#" class="btn btn-dark">Marketing Plans &#9654;</a>
+                                <button type="button" class="btn btn-dark">Marketing Plans &#9654;</button>
                             </div>
                         </article>
 
@@ -111,7 +111,7 @@
                                 <p class="service-desc">
                                     Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati debitis ut a, repellendus corporis iste possimus voluptate dolores ex aspernatur recusandae vitae dolorem aliquam autem accusantium ipsa tempore deserunt. Cumque?
                                 </p>
-                                <a href="#" class="btn btn-dark">Video Plans &#9654;</a>
+                                <button type="button" class="btn btn-dark">Video Plans &#9654;</button>
                             </div>
                         </article>
 
@@ -123,7 +123,7 @@
                                 <p class="service-desc">
                                     Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis, nemo alias amet natus magni, et exercitationem necessitatibus rerum sequi deleniti provident delectus quo cumque nulla sint tempora facere? Quam, adipisci?
                                 </p>
-                                <a href="#" class="btn btn-dark">Web Plans &#9654; </a>
+                                <button type="button" class="btn btn-dark">Web Plans &#9654; </button>
                             </div>
                          </article>
 
@@ -135,9 +135,9 @@
                                 <p class="service-desc">
                                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius vel, rem inventore quo tempora animi mollitia eaque error qui consectetur in reprehenderit magnam at vitae corporis quaerat deleniti explicabo nisi?
                                 </p>
-                                <a href="#" class="btn btn-dark">
+                                <button type="button" class="btn btn-dark">
                                     Print Plans &#9654;
-                                </a>
+                                </button>
                             </div>
                         </article>
                         </div>
@@ -151,9 +151,9 @@
                 <p class="vision-text">
                     Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt velit ipsa odit, minus sit quo at, eaque consequatur dignissimos consequuntur aut itaque modi quae magnam culpa tenetur aspernatur libero voluptatum?
                 </p>
-                <a href="#" class="btn btn-vision">
+                <button type="button" class="btn btn-vision">
                     Learn More &#9654; 
-                </a>
+                </button>
             </div>
          </section>
 
@@ -188,7 +188,68 @@
                 </div>
             </section>
 
-  
+            <!-- Contact section order Form > Hours > Map for mobile; CSS Grid will move the Map beside the Form on desktop-->
+             <section id="contact" class="contact=section">
+                <div class="container">
+                    <h2 class="section-title">Contact Us</h2>
+
+                    <div class="contact-grid">
+                        <!-- Top left area on desktop -->
+                         <div class="contact-form-wrapper">
+                            <h3 class="subsection-title">Send us a message</h3>
+                            <form action="#" method="post" class="contact-form">
+                                <!-- Wrapping each label and input in a <div> so they stck cleanly -->
+                                    <div>
+                                        <label for="fullname">Full Name</label>
+                                        <input type="test" id="fullname" name="fullname" required>
+                                    </div>
+                                <div>
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required> 
+                                </div>
+
+                                <div>
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                </div>
+
+                                <div>
+                                    <button type="submit" class="btn btn-submit">Send</button>
+                                </div>
+                            </form>
+                         </div>
+                         
+                         <!-- Bottom full-width area on desktop -->
+                          <div class="hours-wrapper">
+                            <h3 class="subsection-title">Hours of operation</h3>
+                            <table class="hours-table">
+                                <thead>
+                                    <tr>
+                                        <th>Days</th>
+                                        <th>Hours</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Monday - Friday</td>
+                                        <td>9AM - 6PM</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Saturday - Sunday</td>
+                                        <td>Closed</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                          </div>
+
+                          <!-- Top right area on desktop -->
+                           <div class="location-wrapper">
+                            <h3 class="subsection-title">Location</h3>
+                            <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d5608.17325049204!2d-75.75791114498533!3d45.34706359728687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sAlgonquin%20College!5e0!3m2!1sen!2sca!4v1795541887084!5m2!1sen!2sca" width="600" height="450" title="Map of Algonquin College" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                    </div>
+             </section>
+
     </main>
 
 <footer class="site-footer">
