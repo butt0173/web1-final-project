@@ -55,6 +55,7 @@ table {
              Mobile
 **********************************/
 
+/* For my fonts, i set open sans and #222 on my body first bc i am styling mobile first and want a dark base. */
 body{
     font-family: "Open Sans", sans-serif;
     background-color: #222;
@@ -65,8 +66,10 @@ body{
     margin: auto;
 }
 
+/* AI Prompt: so under my search bar where the yellow is or whatevery colour that is it is meant to be #222 not #c78c06 */
+/* Switched to header #222 so the area under the search bar was the dark colour instead of the yellowy colour and so it is in the middle of the screen */
 header{
-    background-color: #c78c06;
+    background-color: #222;
 }
 
 nav{
@@ -81,6 +84,7 @@ ul{
     padding: 0;
 }
 
+/* Giving links padding so they are easier to tap on mobile screens */
 nav ul a{
 text-decoration: none;
 color: white;
@@ -98,6 +102,7 @@ align-self: flex-start;
     color: #c78c06;
 }
 
+/* I wanted all my nav links dark with gold text by default like the mockups. then I highlighted the first link in gold with dark text */
 .nav-list li:nth-child(1) .nav-link {
     background-color: #c78c06;
     color:#222;
@@ -109,7 +114,7 @@ align-self: flex-start;
          Mobile First Styles
 *****************************************/
 
-/* box sizing from week 5 so padding and borders stay inside widths  */
+/* box sizing (week 5) so padding and borders stay inside widths  */
 
 {box-sizing: border-box;
 }
@@ -165,4 +170,90 @@ img{
         Hero, About, Vision and Buttons
 ***********************************************/
 
+/* Positioned the textbox over the banner image (week 5 i think positioning) with a dark overlay for contrast */
+.banner {
+    position: relative;
+    background-colour: #222;
+}
+
+.banner .container {
+    position: relative;
+}
+
+.banner-img {
+    width: 100%
+}
+
+.banner-box {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    bottom: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+/* main page h1 styling */
+.banner-title {
+  font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.banner-text{
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+/* button styles using #c78c06, #222, and white */
+
+.btn{
+    display: inline-block;
+    padding: 15px 22px;
+    text-decoration: none;
+    border: none;
+}
+
+.btn-primary{
+    background-color: #c78c06;
+    color: #222;
+}
+
+.btn-vision{
+    background-color: #222;
+    color: white;
+    border: 1px solid #c78c06
+}
+
+/* white main background with sde padding inside container */
+
+main {
+    background-color: white;
+    color: #222;
+}
+
+main .container {
+    padding:0 15px;
+}
+
+.section-titles {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+/* about section with #ffe6ac cream background */
+.about-section {
+    background-color: #ffe6ac;
+    padding: 20px 0;
+}
+
+.about-image {
+    margin-bottom: 15px;
+}
 
