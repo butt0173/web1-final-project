@@ -22,26 +22,25 @@
                 </a>
             </div>
             <!-- AI prompt: Create a nav with an unordered list of five anchor links for Home, About Us, Services, Team, and Contact. -->
-            <nav>
-                <ul>
-                    <li >Home</li>
-                    <li >About Us</li>
-                    <li >Services</li>
-                    <li>Team</li>
-                    <li>Contact</li>
+            <nav class="site-nav">
+                <ul class="nav-list">
+                    <!-- using <a> tags with # links so each nav item jumps to its matching section id -->
+                        <!-- Ai Prompt: used to fix a broken <a> tag: can u fix my broken <a> tags in my nav please -->
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
             </nav>
 
             <form class="search-form" action="#" method="get">
-                <input type="search" name="search" placeholder="Search" aria-label="Search site" class="search-input">
-                <button type="submit" class="search-btn" aria-label="Submit Search">&#128269;</button>
-            </form>      
+                <input type="search" name="search" placeholder="Search" class="search-input">
+                <button type="submit" class="search-btn">Search</button>
+            </form>     
         </div>
-</header>
 
-    <main>
-       <!-- Using an <a> tag styled as a gold button since it
-        links down to Contact -->
+      <!-- Moved the hero section inside the header based on class feedback -->
         <section id="home" class="hero-section">
              <div class="container">
                 <img src="images/main-banner.jpg" alt="Three Star Media banner" class="hero-image">
@@ -51,10 +50,14 @@
                      <p class="hero-text">
                         Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, ipsam sit facere quaerat tempore et voluptatem earum quis perferendis ratione voluptas dolores, odio, hic numquam blanditiis aliquid. Maxime, quod quo.
                      </p>
+                    
+                     <a href="#contact" class="btn btn-primary">Connect with us</a>
                  </div>
              </div>
         </section>
+    </header>
        
+    <main>
         <!-- full-width cream background on the section, centered content inside -->
          <section id="about" class="about-section">
             <!-- Stacks on Mobile, switches to a 2 column grid on desktop -->
@@ -75,7 +78,7 @@
                   </div>
              </div>
          </section>
-
+    
          <!-- using <section> for our services; will use a six column CSS grid on desktop so the top two cards span three columns and the bottom three span two columns -->
             <!-- AI prompt: Fix the typos in my services section and change the plan links to button tags with the same classes and text. -->
             <section id="services" class="services-section">
@@ -252,7 +255,7 @@
                     </div>
                 </div>
              </section>
-             </main>
+        </main>
 
     <footer class="site-footer">
         <div class="container">
