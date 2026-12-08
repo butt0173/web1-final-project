@@ -51,3 +51,79 @@ table {
     border-spacing: 0;
 }
 
+/*********************************
+             Mobile
+**********************************/
+
+body{
+    font-family: "Open Sans", sans-serif;
+    background-color: #222;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+header{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #c78c06;
+     max-width: 500px;
+    margin: 0 auto;
+    border: 8px;
+}
+
+nav{
+background-color: #222;
+width: 100%;
+text-align: center;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul a{
+text-decoration: none;
+color: white;
+padding: 10px 20px;
+display: inline-block;
+}
+
+header img{
+align-self: flex-start;
+}
+
+/* This section is where I put the "nth-child" to customize each list item individually, and I added the color and background styles. */
+
+.nav-list li:nth-child(1) .nav-link {
+    background-color: #c78c06;
+    color:#222;
+    display: block;
+    margin: auto;
+}
+
+.nav-list li:nth-child(2) .nav-link {
+    background-color: #222;
+    color: #c78c06;
+}
+
+.nav-list li:nth-child(3) .nav-link {
+    background-color: #222;
+    color: #c78c06;
+}
+
+.nav-list li:nth-child(4) .nav-link {
+    background-color: #222;
+    color: #c78c06;
+}
+
+.nav-list li:nth-child(5) .nav-link {
+    background-color: #222;
+    color: #c78c06;
+}
+
