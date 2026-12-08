@@ -130,6 +130,7 @@ img{
     width:70px;
 }
 
+/* keep input and button side by side using flex */
 .search-form{
     display:flex;
     padding: 0 15px 15px;
@@ -137,17 +138,31 @@ img{
 
 .search-input {
     flex-grow: 1;
-    padding: 8px;
+    padding: 8px 10px;
     border; none;
+    background-color: white;
+    color: #222;
 }
-
+ 
+/* dark button with gold border on the right */
 .search-btn {
+    width:42px;
+    height:42px;
     background-color: #222;
-    color: #c78c06;
     border: 1px solid #c78c06;
-    padding: 8px 12px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
 }
 
+/* Search icon image sized with Button */
+.search-icon{
+    width: 20px;
+    height: 20px;
+}
 
+/*********************************************
+        Hero, About, Vision and Buttons
+***********************************************/
 
 
