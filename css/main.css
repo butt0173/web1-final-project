@@ -66,13 +66,7 @@ body{
 }
 
 header{
-    display:flex;
-    flex-direction: column;
-    align-items: center;
     background-color: #c78c06;
-     max-width: 500px;
-    margin: 0 auto;
-    border: 8px;
 }
 
 nav{
@@ -99,6 +93,10 @@ align-self: flex-start;
 }
 
 /* This section is where I put the "nth-child" to customize each list item individually, and I added the color and background styles. */
+.nav-list li .nav-link {
+    background-color: #222;
+    color: #c78c06;
+}
 
 .nav-list li:nth-child(1) .nav-link {
     background-color: #c78c06;
@@ -107,23 +105,49 @@ align-self: flex-start;
     margin: auto;
 }
 
-.nav-list li:nth-child(2) .nav-link {
-    background-color: #222;
-    color: #c78c06;
+/***************************************
+         Mobile First Styles
+*****************************************/
+
+/* box sizing from week 5 so padding and borders stay inside widths  */
+
+{box-sizing: border-box;
 }
 
-.nav-list li:nth-child(3) .nav-link {
-    background-color: #222;
-    color: #c78c06;
+/* keep images responsive like in week 9 */
+img{
+    max-width: 100%;
+    height: auto;
 }
 
-.nav-list li:nth-child(4) .nav-link {
-    background-color: #222;
-    color: #c78c06;
+/* logo box and search bar stached on mobile */
+.logo-box{
+    background-color: #c78c06;
+    padding: 15px;
 }
 
-.nav-list li:nth-child(5) .nav-link {
+.logo {
+    width:70px;
+}
+
+.search-form{
+    display:flex;
+    padding: 0 15px 15px;
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 8px;
+    border; none;
+}
+
+.search-btn {
     background-color: #222;
     color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 8px 12px;
 }
+
+
+
 
