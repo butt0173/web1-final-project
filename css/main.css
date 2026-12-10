@@ -70,26 +70,27 @@ body{
 /* Switched to header #222 so the area under the search bar was the dark colour instead of the yellowy colour and so it is in the middle of the screen */
 header{
     background-color: #222;
+    padding: 15px 0;
 }
 
 nav{
 background-color: #222;
-width: 100%;
+width: auto;
 text-align: center;
-}
-
-ul{
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
 }
 
 /* Giving links padding so they are easier to tap on mobile screens */
 nav ul a{
 text-decoration: none;
 color: white;
-padding: 10px 20px;
+padding: 12px 18px;
 display: inline-block;
+}
+
+.nav-list li:nth-child(1) .nav-link {
+    background-color: #c78c06;
+    color: #222;
+    display: inline-block;
 }
 
 header img{
@@ -185,16 +186,18 @@ img{
 }
 
 .banner-img {
-    width: 100%
+    width: 100%;
+    display: block;
 }
 
+/* I positioned .banner-box over the image with flex column so the heading, text, and button stack cleanly and stay readable over the dark overlay. */
 .banner-box {
     position: absolute;
     top: 20px;
     left: 0;
     right: 0;
     bottom: 20px;
-    background-color: rgba(0, 0, 0, 0.6);
+    background-color: rgba(0, 0, 0, 0.55);
     color: white;
     padding: 20px 15px;
     display: flex;
@@ -202,6 +205,17 @@ img{
     justify-content: center;
     align-items: flex-start;
 }
+
+/* updated .btn-primary inside the banner to a solid gold background with dark text so it matches the target button. */
+.banner .btn-primary {
+    background-color: #c78c06;
+    color: #222;
+    border: none;
+    display: inline-flec;
+    align-items: center;
+    gap: 10px;
+}
+
 /* main page h1 styling */
 .banner-title {
   font-size: 2.2rem;
@@ -261,13 +275,21 @@ main .container {
     margin-bottom: 15px;
 }
 
-/* vision section with background image and text spacing */
-.vision-section {
+/* I used cover and centre on the vision background so the image fills the section cleanly without stretching or looking awkward. */
+/* I changed my plan and put the dark semi transparent box on .vision-section .container instead of using extra overlay tricks we didn't even learn in class that I would have to search up. */
+    .vision-section {
+    position: relative;
     background-image: url("../images/vision.jpg");
     background-size: cover;
     background-position: center;
     color: white;
     padding: 30px 0;
+}
+
+/* I added a dark semi permanent box around the vision text so the white heading, paragraph, and button stand out clearly.  */
+.vision-section .container {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
 }
 
 .vision-title{
@@ -456,21 +478,42 @@ without adding padding to the full width image */
  /* I am using the min-width: 760px as required by the assignment for desktop layout */
  @media screen and (min-width: 760px) {
 
+    /* I added this to space my nav out better like the mock up */
+    header {
+        background-color: #222;
+        padding: 35px 0;
+    }
+
     /* Flex row so logo, nav links, and search bar sit on one line */
     .header-inner {
+        max-width: 1200px;
+        margin: auto;
         display: flex;
         align-items: center;
         justify-content: space-between;
+        gap: 20px;
     }
 
-    .logo-box {
+     .logo-box {
         /* using the background trasparent because on mobile the logo has a gold bar, but on desktop it sits in the dark header row so transparent blends in better. */
         background-color: transparent;
         padding: 0;
     }
 
+    .logo {
+        width: 90px;
+    }
+
+    /* Added .nav-list in the desktop media query so the link sit in a row and lineup evenly instead of stacking like on mobile. */
     .nav-list {
         display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    nav ul a {
+        padding: 18px 32px;
+        font-size: 1.1rem;
     }
 
     .search-form {
@@ -538,7 +581,7 @@ without adding padding to the full width image */
         order: 2;
     }
 
-    /* Grid-template-areas so form and map are on top of hours spans bottom */
+    /* using grid-template-areas on desktop so the form and map side-by-side on top while hours stretches across the bottom. */
     .contact-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
