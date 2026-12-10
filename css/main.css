@@ -314,3 +314,36 @@ without adding padding to the full width image */
     color: white;
     border: none;
 }
+
+.team-section {
+    padding: 20px 0;
+}
+
+.team-member {
+    background-color: #ffe6ac;
+    margin-bottom: 15px;
+}
+
+.team-img {
+    width: 100%;
+}
+
+.team-info {
+    padding: 15px;
+}
+
+.team-info h3 {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Gold bottom border under the role like the week 7 (I think) h2 border example */
+.team-role {
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #c78c06;
+}
+
