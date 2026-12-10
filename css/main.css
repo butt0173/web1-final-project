@@ -159,12 +159,15 @@ img{
     display:flex;
     justify-content: center;
     align-items: center;
+    padding: 0;
 }
 
-/* Search icon image sized with Button */
-.search-icon{
-    width: 20px;
-    height: 20px;
+/* AI Prompt: how to get the search button icon to look like the gold magnifying glass in the mockup after running into a missing image / emoji color issue */
+/* SVG magnifying glass sized to fit inside the 42px button */
+.search-icon {
+    width: 22px;
+    height: 22px;
+    display: block;
 }
 
 /*********************************************
