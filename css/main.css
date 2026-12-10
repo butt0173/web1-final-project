@@ -437,3 +437,109 @@ without adding padding to the full width image */
     color: #c78c06;
 }
 
+/**************************************************
+            Desktop Media Query (760px+)
+ **************************************************/
+
+ /* I am using the min-width: 760px as required by the assignment for desktop layout */
+ @media screen and (min-width: 760px) {
+
+    /* Flex row so logo, nav links, and search bar sit on one line */
+    .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content; space-between;
+    }
+
+    .logo-box {
+        /* using the background trasparent because... */
+        background-color: transparent;
+        padding: 0;
+    }
+
+    .nav-list {
+        display: flex;
+    }
+
+    .search-form {
+        padding: 0;
+    }
+
+    /* 6-column grid: top 2 cards span 3 columns eac, bottom 3 span 2 each */
+    .services-grid {
+        display:grid;
+        /* I did grid-template reapeat(6,1fr) because,,, */
+        grid-template-columns: repeat(6,1fr);
+        gap: 15px;
+    }
+
+    .service-card {
+        margin-bottom: 0;
+    }
+
+    /* I did this because... */
+    .card-digital,
+    .card-marketing {
+        grid-column: span 3;
+    }
+
+    .card-video,
+    .card-web,
+    .card-print {
+        grid-column: span 2;
+    }
+
+    /* Full-width buttons inside service cards on desktop to match the mockup */
+    .services-grid .btn-dark {
+        display: block;
+        width: 100%
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    /* Team cards side by side with alternating image side using order */
+    .team-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .team-member {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-bottom: 0;
+    }
+
+    /* I used the nth-child(2) here bc... */
+    .team-member:nth-child(2) .team-img {
+        order: 2;
+    }
+
+    /* Grid-template-areas so form and map are on top of hours spans bottom */
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        grid-template-areas:
+            "form map"
+            "hours hours"
+    }
+
+    .contact-form-container {
+        grid-area: map;
+        margin-bottom: 0;
+    }
+
+    .location-container {
+        grid-area: map;
+        margin-bottom: 0;
+    }
+
+    .hours-container {
+        grid-area: hours;
+        margin-bottom: 0;
+    }
+
+    .maps {
+        height: 250px;
+    }
+ }
