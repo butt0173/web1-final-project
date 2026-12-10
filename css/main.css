@@ -114,7 +114,7 @@ align-self: flex-start;
          Mobile First Styles
 *****************************************/
 
-/* box sizing (week 5) so padding and borders stay inside widths  */
+/* box sizing (week 5) so padding and borders stay inside widths */
 
 * {
     box-sizing: border-box;
@@ -145,7 +145,7 @@ img{
 .search-input {
     flex-grow: 1;
     padding: 8px 10px;
-    border; none;
+    border: none;
     background-color: white;
     color: #222;
 }
@@ -174,7 +174,7 @@ img{
 /* Positioned the textbox over the banner image (week 5 i think positioning) with a dark overlay for contrast */
 .banner {
     position: relative;
-    background-colour: #222;
+    background-color: #222;
 }
 
 .banner .container {
@@ -242,8 +242,8 @@ main .container {
     padding:0 15px;
 }
 
-.section-titles {
-    font-size: 2.rem;
+.section-title {
+    font-size: 2.2rem;
     font-weight: bold;
     margin-bottom: 18px;
 }
@@ -261,6 +261,8 @@ main .container {
 /* vision section with background image and text spacing */
 .vision-section {
     background-image: url("../images/vision.jpg");
+    background-size: cover;
+    background-position: center;
     color: white;
     padding: 30px 0;
 }
@@ -304,6 +306,13 @@ without adding padding to the full width image */
 
 .service-desc {
     font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+/* added the serice-card with #ffe6ac background because I didn't have a card rapper rule yet */
+.service-card,
+.card-digital {
+    background-color: #ffe6ac;
     margin-bottom: 15px;
 }
 
@@ -367,7 +376,7 @@ without adding padding to the full width image */
 
  .contact-form label {
     display: block;
-    marging-bottom: 4px;
+    margin-bottom: 4px;
     font-size: 0.9rem;
  }
 
@@ -388,7 +397,7 @@ without adding padding to the full width image */
     padding: 10px 18px;
 }
 
-.hours-container {
+.hours-wrapper {
     margin-top: 20px;
 }
 
@@ -404,7 +413,7 @@ without adding padding to the full width image */
 .hours-table td {
     border: 1px solid #222;
     padding: 10px;
-    text-allign: left;
+    text-align: left;
 }
 
 .hours-table th {
@@ -412,7 +421,7 @@ without adding padding to the full width image */
     font-weight: bold;
 }
 
-.location-container {
+.location-wrapper {
     margin-bottom: 20px;
 }
 
@@ -448,11 +457,11 @@ without adding padding to the full width image */
     .header-inner {
         display: flex;
         align-items: center;
-        justify-content; space-between;
+        justify-content: space-between;OK
     }
 
     .logo-box {
-        /* using the background trasparent because... */
+        /* using the background trasparent because on mobile the logo has a gold bar, but on desktop it sits in the dark header row so transparent blends in better. */
         background-color: transparent;
         padding: 0;
     }
@@ -465,10 +474,22 @@ without adding padding to the full width image */
         padding: 0;
     }
 
+    /* added 2-Column so that about image sits on the left and text sits on the right */
+    .about-inner {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .about-image {
+        margin-bottom: 0;
+    }
+
     /* 6-column grid: top 2 cards span 3 columns eac, bottom 3 span 2 each */
     .services-grid {
         display:grid;
-        /* I did grid-template reapeat(6,1fr) because,,, */
+        /* I did grid-template reapeat(6,1fr) because six divides evenly by both two and three making it easy to do two cards across or three cards across. */
         grid-template-columns: repeat(6,1fr);
         gap: 15px;
     }
@@ -477,12 +498,15 @@ without adding padding to the full width image */
         margin-bottom: 0;
     }
 
-    /* I did this because... */
+    /* I did this because the grid has six columns, so spanning three columns each makes the 
+    top two cards sit side-by-side evenly (3+3=6) well the bottom three card span two columns each */
     .card-digital,
     .card-marketing {
         grid-column: span 3;
     }
 
+    /* my thought process here is the bottom three cards sitting together in one row on desktop, and spanning two columns each
+    (2+2+2=6) fills the whole row evenly. */
     .card-video,
     .card-web,
     .card-print {
@@ -492,24 +516,21 @@ without adding padding to the full width image */
     /* Full-width buttons inside service cards on desktop to match the mockup */
     .services-grid .btn-dark {
         display: block;
-        width: 100%
+        width: 100%;
         text-align: center;
         box-sizing: border-box;
     }
 
-    /* Team cards side by side with alternating image side using order */
-    .team-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-    }
-
+    /*  Keeping .team-grid as a normal block stack on desktop so John Doe and 
+    Bob Rite sit on two separate rows instead of squeezing side-by-side*/
     .team-member {
         display: grid;
         grid-template-columns: 1fr 1fr;
         margin-bottom: 0;
     }
 
-    /* I used the nth-child(2) here bc... */
+    /* I used the nth-child(2) here bc the second team member (Bob) flips the layout so his photo sits on the right while 
+    John's photo stays on the left. */
     .team-member:nth-child(2) .team-img {
         order: 2;
     }
@@ -524,17 +545,18 @@ without adding padding to the full width image */
             "hours hours"
     }
 
-    .contact-form-container {
+    /* Form on left, map on right, hours across bottom */
+    .contact-form-wrapper {
+        grid-area: form;
+        margin-bottom: 0;
+    }
+
+    .location-wrapper {
         grid-area: map;
         margin-bottom: 0;
     }
 
-    .location-container {
-        grid-area: map;
-        margin-bottom: 0;
-    }
-
-    .hours-container {
+    .hours-wrapper {
         grid-area: hours;
         margin-bottom: 0;
     }
