@@ -116,7 +116,8 @@ align-self: flex-start;
 
 /* box sizing (week 5) so padding and borders stay inside widths  */
 
-{box-sizing: border-box;
+* {
+    box-sizing: border-box;
 }
 
 /* keep images responsive like in week 9 */
@@ -242,7 +243,7 @@ main .container {
 }
 
 .section-titles {
-    font-size: 2rem;
+    font-size: 2.rem;
     font-weight: bold;
     margin-bottom: 18px;
 }
@@ -273,4 +274,43 @@ main .container {
 .vision-text{
     font-size: 0.95rem;
     margin-bottom: 15px;
+}
+
+/*********************************
+        Services and Team
+**********************************/
+
+/* adding vertical padding to #Services so the cream cards have breathing room from the vision section above, and I'm keeping the white background of main behind the gaps*/
+
+.services-section {
+    padding: 20px 0;
+}
+
+.service-img {
+    width: 100%;
+}
+
+/* Padding inside .service-info will keep the text off the edges 
+without adding padding to the full width image */
+.service-info{
+    padding: 15px;
+}
+
+.service-title{
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.service-desc {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+/*  I gave the service plan buttons a dark #222 background and white text so they stand out against the
+#ffe6ac card, and removed the default button border to match the mock up */
+.btn-dark {
+    background-color: #222;
+    color: white;
+    border: none;
 }
