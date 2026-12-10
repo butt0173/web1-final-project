@@ -457,7 +457,7 @@ without adding padding to the full width image */
     .header-inner {
         display: flex;
         align-items: center;
-        justify-content: space-between;OK
+        justify-content: space-between;
     }
 
     .logo-box {
