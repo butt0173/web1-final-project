@@ -428,7 +428,7 @@ without adding padding to the full width image */
 /* Iframes need both width and height set per class notes */
 .maps {
     width: 100%;
-    height: 500px;
+    height: 400px;
 }
 
 /* Dark footer with gold text to match the mockup */
