@@ -88,10 +88,17 @@ padding: 12px 18px;
 display: inline-block;
 }
 
+/* the section is where I put the "nth-child" two customize each list item individually, and I added the colour and background styles. */
+.nav-list li .nav-link {
+    background-color: #222;
+    color: #c78c06
+}
+
 .nav-list li:nth-child(1) .nav-link {
-    background-color: #c78c06;
-    color: #222;
+    background-color: c78c06;
+    color:#222;
     display: inline-block;
+    margin: auto;
 }
 
 header img{
@@ -132,6 +139,7 @@ img{
 .logo-box{
     background-color: #c78c06;
     padding: 15px;
+    margin: 0 15px;
 }
 
 .logo {
@@ -179,11 +187,6 @@ img{
 /* Positioned the textbox over the banner image (week 5 i think positioning) with a dark overlay for contrast */
 .banner {
     position: relative;
-    background-color: #222;
-}
-
-.banner .container {
-    position: relative;
 }
 
 .banner-img {
@@ -191,37 +194,39 @@ img{
     display: block;
 }
 
-/* I positioned .banner-box over the image with flex column so the heading, text, and button stack cleanly and stay readable over the dark overlay. */
+/* I kept .banner-box over the image without locking the bottom so the text doesn't spill up into the nav when zoomed in. */
 .banner-box {
     position: absolute;
     top: 20px;
-    left: 0;
-    right: 0;
-    bottom: 20px;
+    left: 15px;
+    right: 15px;
+    max-width: 1200px;
+    margin: auto;
     background-color: rgba(0, 0, 0, 0.55);
     color: white;
     padding: 20px 15px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: flex-start;
 }
 
-/* updated .btn-primary inside the banner to a solid gold background with dark text so it matches the target button. */
+/* Styled .btn-primary inside the banner to a solid gold background with dark text so it matches the target button. */
 .banner .btn-primary {
     background-color: #c78c06;
     color: #222;
     border: none;
-    display: inline-flec;
+    display: inline-flex;
     align-items: center;
     gap: 10px;
 }
 
 /* main page h1 styling */
+/* I kept the mobile heading size around 2.2rem so it doesn't blow up and collide when zoomed. */
 .banner-title {
-  font-size: 2.2rem;
+  font-size: 2.8rem;
     font-weight: bold;
-    margin-bottom: 10px;
+    line-height: 1.15;
+    margin-bottom: 12px;
 }
 
 .banner-text{
@@ -246,7 +251,7 @@ img{
 .btn-vision{
     background-color: #222;
     color: white;
-    border: 1px solid #c78c06
+    border: 1px solid #c78c06;
 }
 
 /* white main background with sde padding inside container */
@@ -277,8 +282,7 @@ main .container {
 }
 
 /* I used cover and centre on the vision background so the image fills the section cleanly without stretching or looking awkward. */
-/* I changed my plan and put the dark semi transparent box on .vision-section .container instead of using extra overlay tricks we didn't even learn in class that I would have to search up. */
-    /* Aligned the vision text to the left and added max-width so it stays readable on the left side like the mockup instead of stretching or sitting in a box on the right. */
+/* Aligned the vision text to the left and added max-width so it stays readable on the left side like the mockup instead of stretching or sitting in a box on the right. */
 .vision-section {
     background-image: url("../images/vision.jpg");
     background-size: cover;
@@ -485,7 +489,7 @@ without adding padding to the full width image */
     /* I added this to space my nav out better like the mock up */
     header {
         background-color: #222;
-        padding: 35px 0;
+        padding: 35px 0 0;
     }
 
     /* Flex row so logo, nav links, and search bar sit on one line */
