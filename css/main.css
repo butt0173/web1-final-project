@@ -277,8 +277,8 @@ main .container {
 
 /* I used cover and centre on the vision background so the image fills the section cleanly without stretching or looking awkward. */
 /* I changed my plan and put the dark semi transparent box on .vision-section .container instead of using extra overlay tricks we didn't even learn in class that I would have to search up. */
-    .vision-section {
-    position: relative;
+    /* Aligned the vision text to the left and added max-width so it stays readable on the left side like the mockup instead of stretching or sitting in a box on the right. */
+.vision-section {
     background-image: url("../images/vision.jpg");
     background-size: cover;
     background-position: center;
@@ -288,8 +288,8 @@ main .container {
 
 /* I added a dark semi permanent box around the vision text so the white heading, paragraph, and button stand out clearly.  */
 .vision-section .container {
-    background-color: rgba(0, 0, 0, 0.6);
-    padding: 20px;
+    padding: 20px 15px;
+    text-align: left;
 }
 
 .vision-title{
@@ -301,6 +301,7 @@ main .container {
 .vision-text{
     font-size: 0.95rem;
     margin-bottom: 15px;
+    max-width: 750px;
 }
 
 /*********************************
