@@ -332,6 +332,8 @@ without adding padding to the full width image */
 
 .service-desc {
     font-size: 0.9rem;
+    /* I added the line height because my lines were not spaced out they were just crammed together. */
+    line-height: 1.4;
     margin-bottom: 15px;
 }
 
