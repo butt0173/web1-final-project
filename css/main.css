@@ -58,6 +58,7 @@ table {
 /* For my fonts, i set open sans and #222 on my body first bc i am styling mobile first and want a dark base. */
 body{
     font-family: "Open Sans", sans-serif;
+    line-height: 1.4;
     background-color: #222;
 }
 
