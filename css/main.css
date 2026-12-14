@@ -171,7 +171,10 @@ img{
 
 /* Positioned the textbox over the banner image (week 5 i think positioning) with a dark overlay for contrast */
 .banner {
-    position: relative;
+    background-image: url("../images/main-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 15px;
 }
 
 .banner-img {
@@ -181,16 +184,11 @@ img{
 
 /* Kept mobile hero text sitting directly over the banner image without. */
 .banner-box {
-  position: absolute;
-  top: 20px;
-  left: 15px;
-  right: 15px;
-  max-width: 1200px;
-  margin: 0 auto;
-  background-color: rgba(0, 0, 0, 0.55);
-  color: white;
-  padding: 35px 30px;
-  box-sizing: border-box;
+ max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+    padding: 25px 20px;
 }
 
 /* main page h1 styling */
@@ -495,16 +493,13 @@ without adding padding to the full width image */
       .search-form {
         padding: 0;
     }
-
+    .banner {
+        padding: 60px 15px;
+    }
+    
     /* I set left: 0; right: 0; margin: 0 auto; on .banner-box inside the 760px media query so max-width: 1200px actually centers the dark box instead of stretching to the edges. */
     .banner-box {
-        top: 35px;
-        left: 0;
-        right: 0;
-        max-width: 1200px;
-        margin: 0 auto;
         padding: 45px 40px;
-        box-sizing: border-box;
     }
 
     /* Bigger heading on desktop so it fills the dark box closer to the mock up height. */
