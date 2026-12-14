@@ -323,10 +323,30 @@ main .container {
     width: 100%;
 }
 
+/*  I made each service card a flex column so the dark button lines up at the bottom even when text lengths differ. */
+.service-card {
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+
+}
+
 /* Padding inside .service-info will keep the text off the edges 
 without adding padding to the full width image */
 .service-info{
     padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+/* I used margin-top: auto so the button gets pushed to the bottom of the card and lines up across the row, and made it full width like the mockup. */
+.services-grid .btn-dark {
+    display: block;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+    margin-top: auto;
 }
 
 .service-title{
