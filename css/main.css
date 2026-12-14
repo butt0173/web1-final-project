@@ -105,17 +105,16 @@ header img{
 align-self: flex-start;
 }
 
-/* This section is where I put the "nth-child" to customize each list item individually, and I added the color and background styles. */
+/* I wanted all my nav links dark with gold text by default like the mockups, then I highlighted the first link in gold with dark text */
 .nav-list li .nav-link {
     background-color: #222;
     color: #c78c06;
 }
 
-/* I wanted all my nav links dark with gold text by default like the mockups. then I highlighted the first link in gold with dark text */
 .nav-list li:nth-child(1) .nav-link {
     background-color: #c78c06;
-    color:#222;
-    display: block;
+    color: #222;
+    display: inline-block;
     margin: auto;
 }
 
@@ -124,7 +123,6 @@ align-self: flex-start;
 *****************************************/
 
 /* box sizing (week 5) so padding and borders stay inside widths */
-
 * {
     box-sizing: border-box;
 }
@@ -194,44 +192,32 @@ img{
     display: block;
 }
 
-/* I kept .banner-box over the image without locking the bottom so the text doesn't spill up into the nav when zoomed in. */
+/* I centered .banner-box with margin: 0 auto and max-width: 1200px on desktop using what we learned in class. */
 .banner-box {
-    position: absolute;
-    top: 20px;
-    left: 15px;
-    right: 15px;
-    max-width: 1200px;
-    margin: auto;
-    background-color: rgba(0, 0, 0, 0.55);
-    color: white;
-    padding: 20px 15px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-/* Styled .btn-primary inside the banner to a solid gold background with dark text so it matches the target button. */
-.banner .btn-primary {
-    background-color: #c78c06;
-    color: #222;
-    border: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
+  position: absolute;
+  top: 20px;
+  left: 15px;
+  right: 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: rgba(0, 0, 0, 0.55);
+  color: white;
+  padding: 35px 30px;
+  box-sizing: border-box;
 }
 
 /* main page h1 styling */
-/* I kept the mobile heading size around 2.2rem so it doesn't blow up and collide when zoomed. */
+/* Bigger heading on desktop so it matches the mockup size.  */
 .banner-title {
-  font-size: 2.8rem;
+    font-size: 2.4rem;
     font-weight: bold;
     line-height: 1.15;
     margin-bottom: 12px;
 }
 
 .banner-text{
-  font-size: 0.9rem;
-  margin-bottom: 10px;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
 }
 
 /* button styles using #c78c06, #222, and white */
@@ -512,6 +498,34 @@ without adding padding to the full width image */
         padding: 35px 0 0;
     }
 
+      .search-form {
+        padding: 0;
+    }
+
+    /* I set left: 0; right: 0; margin: 0 auto; on .banner-box inside the 760px media query so max-width: 1200px actually centers the dark box instead of stretching to the edges. */
+    .banner-box {
+        top: 35px;
+        left: 0;
+        right: 0;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 45px 40px;
+        box-sizing: border-box;
+    }
+
+    /* Bigger heading on desktop so it fills the dark box closer to the mock up height. */
+    .banner-title {
+    font-size: 5.2rem;
+    font-weight: bold;
+    line-height: 1.1;
+    margin-bottom: 18px;
+    }
+
+    .banner-text {
+        font-size: 0.95rem;
+        margin-bottom: 20px;
+    }
+
     /* Flex row so logo, nav links, and search bar sit on one line */
     .header-inner {
         max-width: 1200px;
@@ -542,10 +556,6 @@ without adding padding to the full width image */
     nav ul a {
         padding: 18px 32px;
         font-size: 1.1rem;
-    }
-
-    .search-form {
-        padding: 0;
     }
 
     /* added 2-Column so that about image sits on the left and text sits on the right */
