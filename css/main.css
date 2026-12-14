@@ -88,23 +88,6 @@ padding: 12px 18px;
 display: inline-block;
 }
 
-/* the section is where I put the "nth-child" two customize each list item individually, and I added the colour and background styles. */
-.nav-list li .nav-link {
-    background-color: #222;
-    color: #c78c06
-}
-
-.nav-list li:nth-child(1) .nav-link {
-    background-color: c78c06;
-    color:#222;
-    display: inline-block;
-    margin: auto;
-}
-
-header img{
-align-self: flex-start;
-}
-
 /* I wanted all my nav links dark with gold text by default like the mockups, then I highlighted the first link in gold with dark text */
 .nav-list li .nav-link {
     background-color: #222;
@@ -116,6 +99,10 @@ align-self: flex-start;
     color: #222;
     display: inline-block;
     margin: auto;
+}
+
+header img{
+align-self: flex-start;
 }
 
 /***************************************
@@ -146,7 +133,7 @@ img{
 
 /* keep input and button side by side using flex */
 .search-form{
-    display:flex;
+    display: flex;
     padding: 0 15px 15px;
 }
 
@@ -164,7 +151,7 @@ img{
     height:42px;
     background-color: #222;
     border: 1px solid #c78c06;
-    display:flex;
+    display: flex;
     justify-content: center;
     align-items: center;
     padding: 0;
@@ -192,7 +179,7 @@ img{
     display: block;
 }
 
-/* I centered .banner-box with margin: 0 auto and max-width: 1200px on desktop using what we learned in class. */
+/* Kept mobile hero text sitting directly over the banner image without. */
 .banner-box {
   position: absolute;
   top: 20px;
@@ -207,7 +194,6 @@ img{
 }
 
 /* main page h1 styling */
-/* Bigger heading on desktop so it matches the mockup size.  */
 .banner-title {
     font-size: 2.4rem;
     font-weight: bold;
@@ -221,7 +207,6 @@ img{
 }
 
 /* button styles using #c78c06, #222, and white */
-
 .btn{
     display: inline-block;
     padding: 15px 22px;
@@ -240,15 +225,24 @@ img{
     border: 1px solid #c78c06;
 }
 
-/* white main background with sde padding inside container */
+/* Small triangle indicator on buttons to match the mockups. */
+/* AI prompt: how can I add the little triangle arrow on the right side of the buttons from the mockups without adding extra tags to my HTML? */
+/* I used a CSS ::after pseudo-element with the Unicode triangle (\25B6) so it adds the arrow purely in CSS and keeps my HTML clean. */
+.btn-primary::after,
+.btn::after {
+    content: " \25B6";
+    font-size: 0.7em;
+    margin-left: 8px;
+}
 
+/* white main background with sde padding inside container */
 main {
     background-color: white;
     color: #222;
 }
 
 main .container {
-    padding:0 15px;
+    padding: 0 15px;
 }
 
 .section-title {
