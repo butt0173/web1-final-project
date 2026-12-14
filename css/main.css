@@ -515,7 +515,7 @@ without adding padding to the full width image */
 
     /* Bigger heading on desktop so it fills the dark box closer to the mock up height. */
     .banner-title {
-    font-size: 5.2rem;
+    font-size: 4rem;
     font-weight: bold;
     line-height: 1.1;
     margin-bottom: 18px;
