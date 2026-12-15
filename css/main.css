@@ -43,7 +43,6 @@ blockquote, q {
 blockquote::before, blockquote::after,
 q::before, q::after {
     content: '';
-    content: none;
 }
 
 table {
@@ -182,7 +181,7 @@ img{
     display: block;
 }
 
-/* Kept mobile hero text sitting directly over the banner image without. */
+/* Kept mobile hero text sitting directly over the banner image without moving when you zoom in. */
 .banner-box {
  max-width: 1200px;
     margin: 0 auto;
@@ -291,7 +290,7 @@ main .container {
         Services and Team
 **********************************/
 
-/* adding vertical padding to #Services so the cream cards have breathing room from the vision section above, and I'm keeping the white background of main behind the gaps*/
+/* I added vertical padding to #Services so the cream cards have breathing room from the vision section above, and I'm keeping the white background of main behind the gaps*/
 
 .services-section {
     padding: 20px 0;
@@ -340,7 +339,7 @@ without adding padding to the full width image */
     margin-bottom: 15px;
 }
 
-/* added the serice-card with #ffe6ac background because I didn't have a card rapper rule yet */
+/* I added the serice-card with #ffe6ac background because I didn't have a card rapper rule yet */
 .service-card,
 .card-digital {
     background-color: #ffe6ac;
@@ -497,12 +496,12 @@ without adding padding to the full width image */
         padding: 60px 15px;
     }
     
-    /* I set left: 0; right: 0; margin: 0 auto; on .banner-box inside the 760px media query so max-width: 1200px actually centers the dark box instead of stretching to the edges. */
+    /* I added padding to give the banner box more space inside. */
     .banner-box {
         padding: 45px 40px;
     }
 
-    /* Bigger heading on desktop so it fills the dark box closer to the mock up height. */
+    /* I made the bigger heading on desktop so it fills the dark box closer to the mock up height. */
     .banner-title {
     font-size: 4rem;
     font-weight: bold;
@@ -515,7 +514,7 @@ without adding padding to the full width image */
         margin-bottom: 20px;
     }
 
-    /* Flex row so logo, nav links, and search bar sit on one line */
+    /* I put flex row so logo, nav links, and search bar so they sit on one line. */
     .header-inner {
         max-width: 1200px;
         margin: auto;
@@ -526,7 +525,7 @@ without adding padding to the full width image */
     }
 
      .logo-box {
-        /* using the background trasparent because on mobile the logo has a gold bar, but on desktop it sits in the dark header row so transparent blends in better. */
+        /* I am using the background trasparent because on mobile the logo has a gold bar, but on desktop it sits in the dark header row so transparent blends in better. */
         background-color: transparent;
         padding: 0;
     }
@@ -535,7 +534,7 @@ without adding padding to the full width image */
         width: 90px;
     }
 
-    /* Added .nav-list in the desktop media query so the link sit in a row and lineup evenly instead of stacking like on mobile. */
+    /* I added a .nav-list in the desktop media query so the link sit in a row and lineup evenly instead of stacking like on mobile. */
     .nav-list {
         display: flex;
         align-items: center;
@@ -547,7 +546,7 @@ without adding padding to the full width image */
         font-size: 1.1rem;
     }
 
-    /* added 2-Column so that about image sits on the left and text sits on the right */
+    /* I added the 2-Column so that about image sits on the left and text sits on the right */
     .about-inner {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -559,7 +558,7 @@ without adding padding to the full width image */
         margin-bottom: 0;
     }
 
-    /* 6-column grid: top 2 cards span 3 columns eac, bottom 3 span 2 each */
+    /* I added 6-column grid: top 2 cards span 3 columns eac, bottom 3 span 2 each */
     .services-grid {
         display:grid;
         /* I did grid-template reapeat(6,1fr) because six divides evenly by both two and three making it easy to do two cards across or three cards across. */
@@ -586,7 +585,7 @@ without adding padding to the full width image */
         grid-column: span 2;
     }
 
-    /* Full-width buttons inside service cards on desktop to match the mockup */
+    /* the  buttons are full-width inside the service cards on desktop to match the mockup */
     .services-grid .btn-dark {
         display: block;
         width: 100%;
@@ -594,7 +593,7 @@ without adding padding to the full width image */
         box-sizing: border-box;
     }
 
-    /*  Keeping .team-grid as a normal block stack on desktop so John Doe and 
+    /*  I kept .team-grid as a normal block stack on desktop so John Doe and 
     Bob Rite sit on two separate rows instead of squeezing side-by-side*/
     .team-member {
         display: grid;
@@ -608,7 +607,7 @@ without adding padding to the full width image */
         order: 2;
     }
 
-    /* using grid-template-areas on desktop so the form and map side-by-side on top while hours stretches across the bottom. */
+    /* I used grid-template-areas on the desktop so the form and map side-by-side on top while hours stretches across the bottom. */
     .contact-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
